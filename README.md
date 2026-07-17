@@ -8,7 +8,7 @@ We built **Sing-OK** because karaoke should feel like a party, not a tech suppor
 
 **Sing-OK** is a free online karaoke app built around shared rooms: one host controls the big screen, everyone else joins from their phones, and the queue keeps moving. No cluttered storefronts. No “premium unlock” wall just to search a song. Open [sing-ok.com](https://sing-ok.com), create a room, and pass the mic.
 
-This repository is the **public Android App Bundle** drop for Sing-OK — the Google Play–ready package you can upload when publishing the mobile app.
+This repository is the **public Android APK** drop for Sing-OK — download it, install it on your phone, and open the full-screen karaoke app.
 
 ---
 
@@ -53,7 +53,7 @@ A good **free online karaoke app** should:
 - Stay readable in a dark living room
 - Avoid turning every chorus into an ad break
 
-That is the bar we set for Sing-OK. The website is the fastest path for guests. The Android package in this repo is for publishing through Google Play when you are ready.
+That is the bar we set for Sing-OK. Guests can still join from the website with zero install. Hosts who want a dedicated app can download the APK from this repo.
 
 ---
 
@@ -85,28 +85,32 @@ Solo karaoke on the homepage is there for practice, late-night warmups, or testi
 
 ---
 
-## Android App Bundle in This Repo
+## Android APK in This Repo
 
 ### Download
 
-**[releases/sing-ok.aab](releases/sing-ok.aab)** — Sing-OK Android App Bundle (Play-ready)
+**[releases/sing-ok.apk](releases/sing-ok.apk)** — Sing-OK Android app (sideload install)
 
 | Detail | Value |
 |--------|--------|
 | Package ID | `com.singok.app` |
 | App name | Sing-OK |
-| Format | `.aab` (Android App Bundle) |
+| Format | `.apk` (installable on Android) |
 | Content | Loads the live app at [sing-ok.com](https://sing-ok.com) |
 
-### How `.aab` files work
+### How to install on your phone
 
-An **Android App Bundle** is what Google Play asks you to upload. Play then builds optimized install packages for each device.
+1. On your Android phone, open this GitHub page (or the direct APK link) in Chrome.
+2. Download **[sing-ok.apk](releases/sing-ok.apk)**.
+3. If Android blocks the install, tap **Settings** → allow install from that source (Chrome / Files).
+4. Open the APK → **Install** → **Open**.
+5. Search your app drawer for **Sing-OK**.
 
-- Upload `sing-ok.aab` in [Google Play Console](https://play.google.com/console) → your app → **Internal testing** or **Production** → **Create release**.
-- You generally **cannot** sideload an `.aab` the way you install an `.apk`.
-- Guests who want to sing tonight can use **[sing-ok.com](https://sing-ok.com)** in Chrome — no store listing required.
+**Tips**
 
-Start with **Internal testing**, add trusted testers, then promote when your listing, privacy policy, and content rating are ready. Sing-OK’s privacy and terms pages are on the main site for that checklist.
+- Needs internet — the app opens the live Sing-OK site.
+- Guests do **not** need the APK; they can join at [sing-ok.com](https://sing-ok.com) in any browser.
+- If Play Protect warns on a sideloaded APK, choose **Install anyway** / more details (common for apps not yet on the Play Store).
 
 ---
 
@@ -129,7 +133,7 @@ That rhythm — join, queue, sing, repeat — is the whole product.
 - **House party hosts** who want a fair queue without becoming full-time DJs
 - **Friend groups** tired of ad-heavy karaoke apps
 - **Community nights** that need a quick shared-screen workflow
-- **Publishers** who need a Play-ready Android bundle for Sing-OK
+- **Hosts** who want a one-tap Sing-OK icon instead of hunting for a browser tab
 
 If you need a full venue rack with wired mics and DSP, that is a different category. If you need “everyone is singing in five minutes,” you are in the right place.
 
@@ -143,21 +147,21 @@ If you need a full venue rack with wired mics and DSP, that is a different categ
 4. Use the host controls to keep the night moving.
 5. Optional: sign in with Google to save favorites.
 
-**Publishers / testers:** download [`releases/sing-ok.aab`](releases/sing-ok.aab) and upload it to Google Play Console.
+**Android hosts:** download [`releases/sing-ok.apk`](releases/sing-ok.apk) and install it on your phone or tablet.
 
 ---
 
 ## Closing Notes
 
-Karaoke is social glue. The tech should disappear so the room can get loud. We built Sing-OK to remove the awkward setup layer — and this public repo exists so the Android App Bundle is easy to grab when you put Sing-OK on Google Play.
+Karaoke is social glue. The tech should disappear so the room can get loud. We built Sing-OK to remove the awkward setup layer — and this public repo exists so the Android APK is easy to grab whenever you want the app on your home screen.
 
 Create a room. Pass the mic. Keep the queue fair. If it makes your next night easier, tell a friend.
 
 **Try it live:** [sing-ok.com](https://sing-ok.com)  
-**Android App Bundle:** [releases/sing-ok.aab](releases/sing-ok.aab)
+**Android APK:** [releases/sing-ok.apk](releases/sing-ok.apk)
 
 ---
 
 ### Tags
 
-`free online karaoke app`, `karaoke party app`, `online karaoke room`, `YouTube karaoke queue`, `QR karaoke join`, `Sing-OK`, `Android App Bundle`, `Google Play karaoke`
+`free online karaoke app`, `karaoke party app`, `online karaoke room`, `YouTube karaoke queue`, `QR karaoke join`, `Sing-OK`, `Android APK`, `karaoke app download`
